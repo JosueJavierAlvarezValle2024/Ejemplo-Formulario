@@ -7,14 +7,14 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <style>
-        /* Fondo negro con degradado sutil, igual que el index */
+        
         body { 
             background: linear-gradient(135deg, #0a0a0a 0%, #222222 100%); 
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
             min-height: 100vh;
             padding: 40px 0;
         }
-        /* Contenedor blanco con sombra naranja */
+        
         .report-card { 
             background: #ffffff; 
             border-radius: 15px; 
@@ -22,20 +22,20 @@
             box-shadow: 0 15px 40px rgba(255, 102, 0, 0.25); 
             overflow: hidden; 
         }
-        /* Encabezado Naranja con línea negra */
+        
         .header-accent { 
             background: linear-gradient(90deg, #ff6600 0%, #ff8c33 100%); 
             color: white; 
             padding: 25px; 
             border-bottom: 5px solid #000000;
         }
-        /* Estilos de las etiquetas (Naranja) y los valores (Negro) */
+        
         .label-style { color: #ff6600; font-size: 0.85rem; text-transform: uppercase; font-weight: bold; margin-bottom: 2px; }
         .label-style i { color: #000000; margin-right: 5px; }
         .value-style { color: #212529; font-size: 1.1rem; border-bottom: 1px solid #e0e0e0; margin-bottom: 15px; padding-bottom: 5px; font-weight: 500; }
         .color-preview { width: 40px; height: 20px; display: inline-block; border-radius: 4px; border: 1px solid #000; vertical-align: middle; margin-right: 8px;}
         
-        /* Botón de regreso */
+        
         .btn-custom { 
             background-color: #000000; 
             color: #ff6600; 
