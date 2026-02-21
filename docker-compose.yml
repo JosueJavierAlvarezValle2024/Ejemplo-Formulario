@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  mi_servidor:
+    image: php:8.2-apache
+    container_name: servidor_josue_final
+    ports:
+      - "8085:80"  # Usaremos el puerto 8085 para evitar choques previos
+    volumes:
+      - ./public_html:/var/www/html
